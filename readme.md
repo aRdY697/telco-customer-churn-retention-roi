@@ -4,7 +4,7 @@ This project analyzes customer churn for a California telecom provider using the
 
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/views/telco_churn_extract/Dashboard1)
 
-![Telco Customer Churn Dashboard](images/telco_churn_dashboard_preview.png)
+![Telco Customer Churn Dashboard](images/telco_churn_dashboard_preview.jpg)
 
 ## Business Problem
 
@@ -70,9 +70,9 @@ telco-customer-churn-retention-roi/
 ├── tableau/
 │   └── telco_churn.twbx                    # Packaged Tableau workbook
 ├── report/
-│   └── telco_churn_executive_report.pdf    # 2-page project report & recommendations
+│   └── telco_churn_executive_report.pdf    # 3-page project report & recommendations
 ├── images/
-│   └── telco_churn_dashboard_preview.png   # Dashboard screenshot
+│   └── telco_churn_dashboard_preview.jpg   # Dashboard screenshot
 └── README.md
 ```
 
